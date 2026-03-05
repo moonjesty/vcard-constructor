@@ -11,3 +11,181 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Default light theme */
+body[data-theme="light"] {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Dark theme */
+body[data-theme="dark"] {
+  background-color: #121212;
+  color: #f8f9fa;
+}
+
+/* Bootstrap override examples */
+[data-theme="dark"] .card {
+  background-color: #1e1e1e;
+  color: #f8f9fa;
+}
+
+[data-theme="dark"] .btn-light {
+  background-color: #333;
+  color: #f8f9fa;
+}
+
+[data-theme="dark"] .form-control {
+  background-color: #2b2b2b;
+  color: #f8f9fa;
+  border: 1px solid #444;
+}
+
+
+/* Light theme */
+[data-theme="light"] .modal-content {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+[data-theme="light"] .modal-header,
+[data-theme="light"] .modal-footer {
+  border-color: #dee2e6;
+}
+
+/* Dark theme */
+[data-theme="dark"] .modal-content {
+  background-color: #1e1e1e;
+  color: #f8f9fa;
+}
+
+[data-theme="dark"] .modal-header,
+[data-theme="dark"] .modal-footer {
+  border-color: #333;
+}
+
+[data-theme="dark"] .btn-secondary {
+  background-color: #444;
+  border-color: #444;
+  color: #fff;
+}
+
+
+
+[data-theme="dark"] .btn-dark {
+  background-color: #222;
+  border-color: #222;
+  color: #fff;
+}
+
+/* Accordion */
+[data-theme="dark"] .accordion-item {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+[data-theme="dark"] .accordion-button {
+  background-color: #2b2b2b;
+  color: #f8f9fa;
+  border-color: #333;
+}
+
+[data-theme="dark"] .accordion-button:not(.collapsed) {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+[data-theme="dark"] .accordion-body {
+  background-color: #1e1e1e;
+  color: #f8f9fa;
+}
+
+/* Inputs and selects */
+[data-theme="dark"] .form-select {
+  background-color: #2b2b2b;
+  color: #f8f9fa;
+  border: 1px solid #444;
+}
+
+/* Textarea */
+[data-theme="dark"] textarea.form-control {
+  background-color: #2b2b2b;
+  color: #f8f9fa;
+  border: 1px solid #444;
+}
+
+/* Placeholder color for inputs */
+[data-theme="dark"] .form-control::placeholder {
+  color: #ddd;
+}
+
+/* Alerts */
+[data-theme="dark"] .alert-danger {
+  background-color: #3a1f1f;
+  color: #ffb3b3;
+  border-color: #5a2a2a;
+}
+
+/* Buttons in dark theme */
+[data-theme="dark"] .btn-outline-secondary {
+  color: #f8f9fa;
+  border-color: #555;
+}
+
+[data-theme="dark"] .btn-outline-secondary:hover {
+  background-color: #555;
+  color: #fff;
+}
+
+[data-theme="dark"] .btn-outline-danger {
+  color: #ffb3b3;
+  border-color: #883b3b;
+}
+
+[data-theme="dark"] .btn-outline-danger:hover {
+  background-color: #883b3b;
+  color: #fff;
+}
+
+/* Preview section */
+[data-theme="dark"] .vcard-preview {
+  background-color: #1e1e1e;
+  color: #f8f9fa;
+  border: 1px solid #333;
+}
+
+/* Spinner */
+[data-theme="dark"] .spinner-border {
+  color: #0d6efd;
+}
+
+/* Accordion hover and focus tweaks */
+[data-theme="dark"] .accordion-button:focus {
+  box-shadow: none;
+  background-color: #2f2f2f;
+}
+
+[data-theme="dark"] .accordion-button:hover {
+  background-color: #323232;
+}
+
+/* Labels */
+[data-theme="dark"] label,
+[data-theme="dark"] .form-label {
+  color: #ddd;
+}
+
+/* Preview sticky panel adjustments */
+[data-theme="dark"] .position-sticky {
+  background-color: #121212;
+}
+
+[data-theme="dark"] .text-muted {
+  color: #a9a9a9 !important;
+}
+ 
+
+.vcard-public-page {
+  background-color: #f8f9fa !important;
+  color: #000 !important;
+}
